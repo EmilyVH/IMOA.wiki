@@ -4,3 +4,5 @@
 - Create basic game loop/set-up
 - Concept art
 - Decide initial (main) roles
+- Tri-age thing?
+- UML diagram? 
