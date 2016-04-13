@@ -10,7 +10,7 @@ Must:
 Should:
 - Procedurally generate environment
 - Have different levels
-- Have State-changing (phasing)
+- Have state-changing (phasing)
 - Include sound effects
 
 Could:
