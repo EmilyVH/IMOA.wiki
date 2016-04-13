@@ -1,5 +1,6 @@
 - Decide on languages/engine
 - Brainstorm-develop-cull ideas
+- Think of name!
 - Create basic game loop/set-up
 - Concept art
 - Decide initial (main) roles
