@@ -1,0 +1,7 @@
+- Web-based game
+- Actually playable and balanced! (Solid game-play foundation)
+- Unique/original elements
+- Context? Interesting back-story?
+- Procedural components?
+- Pretty graphics!
+- Sound effects/music
