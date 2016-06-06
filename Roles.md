@@ -1,0 +1,4 @@
+- Player Class
+- Environment + Pick-Ups
+- Game Control (score/ high scores)
+- GUI
